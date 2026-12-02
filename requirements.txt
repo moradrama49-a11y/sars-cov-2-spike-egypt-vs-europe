@@ -1,0 +1,10 @@
+# Analysis
+biopython>=1.80
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# Document building (scripts/08_build_documents.py)
+pypandoc_binary>=1.13
+python-docx>=1.1
+pymupdf>=1.24          # optional: writes author/title into the PDF

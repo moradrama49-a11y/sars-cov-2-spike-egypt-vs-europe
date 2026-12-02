@@ -1,0 +1,12 @@
+# Local identity — never committed
+.student_id
+
+# Submission documents carry the student ID; the ID-free copies in docs/ are
+# the ones tracked here. Rebuild with: python scripts/08_build_documents.py
+/report.pdf
+/report.docx
+
+# Build artefacts
+__pycache__/
+*.pyc
+data/processed/_*
