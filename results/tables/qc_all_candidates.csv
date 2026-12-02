@@ -1,0 +1,51 @@
+accession,country,collection_date,cds_source,cds_length,ambiguous,ambiguous_frac,starts_atg,in_frame,internal_stops,passed,reason
+MW723194.1,Austria,2021-03-01,annotation,3813,0,0.00000,True,True,0,True,ok
+OU026742.1,Poland,2021-03-01,homology,3816,0,0.00000,True,True,0,True,ok
+OU470890.1,Italy,2021-03-03,homology,3813,0,0.00000,True,True,0,True,ok
+PZ765895.1,Spain,2021-03-03,annotation,3822,0,0.00000,True,True,0,True,ok
+OK356627.1,Netherlands,2021-03-13,annotation,3813,0,0.00000,True,True,0,True,ok
+OU470783.1,Italy,2021-03-18,homology,3813,0,0.00000,True,True,0,True,ok
+MW913390.1,Austria,2021-03-20,annotation,3813,0,0.00000,True,True,0,True,ok
+PZ765909.1,Spain,2021-03-23,annotation,3807,350,0.09194,True,True,0,False,9.19% ambiguous
+MZ914594.1,Spain,2021-03-24,annotation,3813,0,0.00000,True,True,0,True,ok
+OL548847.1,Austria,2021-03-27,annotation,3813,0,0.00000,True,True,0,True,ok
+OK356625.1,Netherlands,2021-04-04,annotation,3813,1,0.00026,True,True,0,True,ok
+OU320206.1,Poland,2021-04-08,homology,3813,0,0.00000,True,True,0,True,ok
+OU471175.1,Italy,2021-04-09,homology,3813,0,0.00000,True,True,0,True,ok
+OK356628.1,Netherlands,2021-04-19,annotation,3813,45,0.01180,True,True,0,False,1.18% ambiguous
+OU324527.1,Poland,2021-04-21,homology,3813,0,0.00000,True,True,0,True,ok
+OK356629.1,Netherlands,2021-04-26,annotation,3813,47,0.01233,True,True,0,False,1.23% ambiguous
+OL546819.1,Austria,2021-04-26,annotation,3813,20,0.00525,True,True,0,True,ok
+OU471010.1,Italy,2021-05-04,homology,3813,0,0.00000,True,True,0,True,ok
+PZ765833.1,Spain,2021-05-06,annotation,3813,0,0.00000,True,True,0,True,ok
+OV101107.1,Poland,2021-05-11,homology,3813,0,0.00000,True,True,0,True,ok
+PZ765832.1,Spain,2021-05-12,annotation,3813,0,0.00000,True,True,0,True,ok
+OL546792.1,Austria,2021-05-22,annotation,3813,0,0.00000,True,True,0,True,ok
+OK356633.1,Netherlands,2021-05-31,annotation,3813,0,0.00000,True,True,0,True,ok
+ON506964.1,Italy,2021-05-31,annotation,3816,0,0.00000,True,True,0,True,ok
+OV101591.1,Poland,2021-05-31,homology,3819,46,0.01205,True,True,0,False,1.20% ambiguous
+MW828620.1,Egypt,2021-03-01,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ380274.1,Egypt,2021-03-01,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ380270.1,Egypt,2021-03-07,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ382832.1,Egypt,2021-03-10,annotation,3822,0,0.00000,True,True,0,True,ok
+MW831574.1,Egypt,2021-03-13,annotation,3822,0,0.00000,True,True,0,True,ok
+MW831583.1,Egypt,2021-03-22,annotation,3822,0,0.00000,True,True,0,True,ok
+MW831595.1,Egypt,2021-03-22,annotation,3822,3,0.00078,True,True,0,True,ok
+MW916316.1,Egypt,2021-04-01,annotation,3813,0,0.00000,True,True,0,True,ok
+MZ042989.1,Egypt,2021-04-09,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ043001.1,Egypt,2021-04-18,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ043014.1,Egypt,2021-04-18,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ087794.1,Egypt,2021-04-25,annotation,3822,1,0.00026,True,True,0,True,ok
+MZ087806.1,Egypt,2021-04-25,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ087819.1,Egypt,2021-04-25,annotation,3822,1,0.00026,True,True,0,True,ok
+MZ350809.1,Egypt,2021-05-01,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ093195.1,Egypt,2021-05-02,annotation,3822,0,0.00000,True,True,0,True,ok
+MZ093207.1,Egypt,2021-05-02,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001899.1,Egypt,2021-05-03,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001871.1,Egypt,2021-05-06,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001916.1,Egypt,2021-05-08,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001918.1,Egypt,2021-05-13,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001905.1,Egypt,2021-05-16,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001948.1,Egypt,2021-05-17,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001914.1,Egypt,2021-05-22,annotation,3822,0,0.00000,True,True,0,True,ok
+OK001935.1,Egypt,2021-05-29,annotation,3822,0,0.00000,True,True,0,True,ok
