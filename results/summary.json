@@ -1,0 +1,58 @@
+{
+  "design": {
+    "reference_region": "Europe (Austria, Italy, Netherlands, Poland, Spain)",
+    "case_region": "Egypt",
+    "gene": "SARS-CoV-2 spike (S) CDS",
+    "collection_window": "2021-03-01..2021-05-31",
+    "n_reference": 10,
+    "n_case": 10,
+    "anchor": "NC_045512.2 (Wuhan-Hu-1)"
+  },
+  "consensus": {
+    "length_nt": 3813,
+    "length_aa": 1270,
+    "identity_to_wuhan_pct": 99.8164
+  },
+  "identity_to_consensus": {
+    "europe_median_pct": 99.9738,
+    "egypt_median_pct": 99.7377,
+    "mannwhitney_u": 87.0,
+    "mannwhitney_p": 0.005327870107254369
+  },
+  "divergence": {
+    "europe_aa_changes_total": 25,
+    "egypt_aa_changes_total": 112,
+    "europe_aa_changes_per_sequence": 2.5,
+    "egypt_aa_changes_per_sequence": 11.2
+  },
+  "distinct_aa_changes": 28,
+  "dissimilar_regions": 16,
+  "lineages": {
+    "europe_reference": {
+      "B.1.1.7": 8,
+      "B.1.258": 1,
+      "B.1.177": 1
+    },
+    "egypt_cases": {
+      "B.1": 1,
+      "C.36.3": 3,
+      "C.36": 1,
+      "B.1.1.7": 2,
+      "B.1.170": 1,
+      "C.17": 2
+    }
+  },
+  "composition_metrics_significant_holm": [
+    "pct_A",
+    "pct_C",
+    "pct_E",
+    "pct_I",
+    "pct_K",
+    "pct_L",
+    "pct_M",
+    "pct_N",
+    "pct_Q",
+    "pct_S",
+    "pct_W"
+  ]
+}
