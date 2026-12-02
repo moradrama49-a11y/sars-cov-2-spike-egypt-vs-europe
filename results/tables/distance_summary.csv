@@ -1,0 +1,4 @@
+comparison,mean_p_distance,mean_nt_differences,n_pairs
+within_europe,0.001294,4.95,45
+within_egypt,0.001913,7.31,45
+between_cohorts,0.002593,9.91,100
