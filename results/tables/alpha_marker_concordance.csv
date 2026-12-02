@@ -1,0 +1,23 @@
+accession,group,pangolin,alpha_markers_present,alpha_markers_total,has_D614G,present,absent,unresolved,labelled_alpha,discordant
+NC,anchor,A (reference),0,9,False,,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,False,False
+CONSENSUS,consensus,consensus,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,False,False
+MZ042989.1,egypt_cases,B.1.1.7,5,9,True,N501Y;A570D;D614G;P681H;T716I;D1118H,del69;del70;del144;S982A,,True,True
+OK001905.1,egypt_cases,B.1.1.7,3,9,True,A570D;D614G;P681H;D1118H,del69;del70;del144;N501Y;T716I;S982A,,True,True
+MW828620.1,egypt_cases,B.1,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MZ382832.1,egypt_cases,C.36.3,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MW831583.1,egypt_cases,C.36,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MZ087794.1,egypt_cases,C.36.3,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MZ087819.1,egypt_cases,C.36.3,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MZ093207.1,egypt_cases,B.1.170,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+OK001916.1,egypt_cases,C.17,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+OK001935.1,egypt_cases,C.17,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+MW723194.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OU470890.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OK356627.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+MW913390.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OU470783.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OK356625.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OU320206.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+MZ914594.1,europe_reference,B.1.1.7,9,9,True,del69;del70;del144;N501Y;A570D;D614G;P681H;T716I;S982A;D1118H,,,True,False
+OU026742.1,europe_reference,B.1.258,2,9,True,del69;del70;D614G,del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
+PZ765895.1,europe_reference,B.1.177,0,9,True,D614G,del69;del70;del144;N501Y;A570D;P681H;T716I;S982A;D1118H,,False,False
