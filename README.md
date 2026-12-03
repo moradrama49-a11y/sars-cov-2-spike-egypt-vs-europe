@@ -8,10 +8,13 @@ Assignment 2 — a comparative study of genomic variation between two geographic
 
 | File | What it is |
 |---|---|
-| [`report.pdf`](report.pdf) | the report, ready to submit |
-| [`report.docx`](report.docx) | the same report, editable in Word |
-| [`REPORT.md`](REPORT.md) | the written source both are generated from |
-| [`report.html`](report.html) | web version |
+| [`REPORT.md`](REPORT.md) | the report, rendered inline on GitHub with all eight figures |
+| [`docs/report.pdf`](docs/report.pdf) | the same report as a 14-page PDF |
+| [`docs/report.docx`](docs/report.docx) | the same report, editable in Word |
+
+`report.pdf` and `report.docx` are also built at the project root with the
+student ID filled in; those two are deliberately untracked, so the copies in
+`docs/` are the ones in this repository.
 
 Fill in the name / ID / course / instructor row at the top of `REPORT.md`, then
 re-run `python scripts/08_build_documents.py` to regenerate the .docx and .pdf.
@@ -53,7 +56,7 @@ python scripts/08_build_documents.py         # REPORT.md -> report.docx + report
 
 **Requirements:** Python 3 with `biopython`, `numpy`, `scipy`, `matplotlib`.
 Document building additionally needs `pypandoc_binary` and `python-docx`; the PDF
-step uses Microsoft Word if installed, otherwise headless Chrome/Edge.
+step uses Microsoft Word through COM. Without Word the `.docx` is still produced.
 Steps 1 and 3 need internet access; everything after runs offline.
 
 No external aligner is required — MAFFT/MUSCLE/Clustal have no build for this platform, so the
